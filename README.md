@@ -9,7 +9,7 @@ Follow these instructions to get a copy of the project up and running on your lo
 ### Prerequisites
 
 Ensure you have the following installed:
-- Python 3.10 or higher
+- Python 3.11 or higher
 - pip (Python package installer)
 
 ### Installation
